@@ -1,0 +1,12 @@
+build/
+dist/
+src/gen.h
+src/*.PNG
+src/*.o
+src/*.elf
+src/*.prx
+src/*.SFO
+*.PBP
+*.dat
+*.swf
+__pycache__/
